@@ -12559,7 +12559,7 @@ packages:
     resolution: {integrity: sha512-8xTQw2yomVQWG1mLJKD7RrwXN8PkgRYKDShOBhtlu2MqOTboc4O5dVYhPgLigcKMAtwJ0GZty5N44EbLGZN3FA==}
 
   handlebars@4.7.8:
-    resolution: {integrity: sha512-kGDhpkOnMXrwrYvGQDlgStXQdQYcP+v+6EbQH+y6d+mt+Yc3A8CJsOAKNg7IvERgZnLJVocwZHpOlMsQhADNHA==, tarball: https://patch.socket.dev/patch/npm/handlebars/4.7.8/0dd712ba-f089-4a92-b093-f96b7788900e/741aacbe-4f2d-44ce-bb6c-080c68ca0719/handlebars-4.7.8.tgz}
+    resolution: {integrity: sha512-87LM32LWk1edu2oT+uXXOprZFhd2YovLbsfLx00xa9KGeIOu7b2PhpjSUc+MYhleU5BNtNxmvUVxGr64FjV6ng==, tarball: https://patch.socket.dev/patch/npm/handlebars/4.7.8/4b0fd5c9-8f40-42a3-8e25-c4e55617fd5a/00596017-dba3-4cc1-a0f9-106d4741b13e/handlebars-4.7.8.tgz}
     engines: {node: '>=0.4.7'}
     hasBin: true
 
@@ -14797,7 +14797,7 @@ packages:
     engines: {node: '>=12.0.0'}
 
   proxy-addr@2.0.7:
-    resolution: {integrity: sha512-llQsMLSUDUPT44jdrU/O37qlnifitDP+ZwrmmZcoSKyLKvtZxpyV0n2/bD/N4tBAAZ/gJEdZU7KMraoK1+XYAg==}
+    resolution: {integrity: sha512-UYJwnrXk9M6vrkaApmib6I5CQNoInTsfEETDAv2kFm7BOnuNHcYmCtAGamnNRw0N2BFxPXEARbqrBVohkb/A7A==, tarball: https://patch.socket.dev/patch/npm/proxy-addr/2.0.7/ed4f39ad-e8eb-4d33-a899-74761e723432/82d96e39-a1a4-4ef1-875b-5917520e6e70/proxy-addr-2.0.7.tgz}
     engines: {node: '>= 0.10'}
 
   proxy-agent@6.5.0:
@@ -15328,7 +15328,7 @@ packages:
       seroval: ^1.0
 
   seroval@1.5.0:
-    resolution: {integrity: sha512-FVjp43cR7enbP2BkcaYzwWzeq1HdGzJuQP5yh1Fg+BdbMbYNJcy8OQ6HG40kuwX6Vat6kLCsXHSqmvC/xSKHrg==, tarball: https://patch.socket.dev/patch/npm/seroval/1.5.0/57cc3d13-6a1d-431b-b99b-7bf7285c7f00/ef90c938-9b50-403d-80d4-7b0b713454f6/seroval-1.5.0.tgz}
+    resolution: {integrity: sha512-WvLaxh7GfU6hW31OOsU83Tr1dM7BtJKAQdLERNPfdzos4ci0hVzqISAnM6sfe9b10H7S2vwiV/Mh4PGMU5kgNA==, tarball: https://patch.socket.dev/patch/npm/seroval/1.5.0/9901cf90-b9e8-4137-993e-279332c6ba98/7831f872-37aa-4336-a491-c317930c9963/seroval-1.5.0.tgz}
     engines: {node: '>=10'}
 
   serve-static@1.16.2:
@@ -15855,7 +15855,7 @@ packages:
     engines: {node: '>=12.0.0'}
 
   tinypool@2.1.0:
-    resolution: {integrity: sha512-Pugqs6M0m7Lv1I7FtxN4aoyToKg1C4tu+/381vH35y8oENM/Ai7f7C4StcoK4/+BSw9ebcS8jRiVrORFKCALLw==}
+    resolution: {integrity: sha512-QtPUHus8g8TPSOxIIayfB8hrJIq3bJUwsKJo8OFXKDSXSVFz00q7kmQTypszlFxjg852fhdQB0jD9dsLEIbRtQ==, tarball: https://patch.socket.dev/patch/npm/tinypool/2.1.0/45a7e9f8-6e94-4758-875e-295f9db0702d/4cb22b5b-8d63-4ee7-9501-40f629141e56/tinypool-2.1.0.tgz}
     engines: {node: ^20.0.0 || >=22.0.0}
 
   tinyrainbow@1.2.0:
